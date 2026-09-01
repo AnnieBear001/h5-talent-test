@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>天赋挖掘机 · 开干吧少女</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- 启动页 -->
+    <section class="screen" id="screen-start">
+      <span class="decor decor-1">✨</span>
+      <span class="decor decor-2">🌷</span>
+      <span class="decor decor-3">⭐</span>
+      <span class="decor decor-4">✨</span>
+      <div class="start-card">
+        <h1 class="brand-title" id="start-title">🌸 天赋挖掘机</h1>
+        <p class="start-tagline" id="start-tagline">少女，这不是考试。没有对错，只有“这说的就是我”。</p>
+        <div class="start-body" id="start-body"></div>
+        <button class="btn-primary" id="btn-start">✨ 我准备好了</button>
+        <p class="start-footer" id="start-footer">🕐 约 5 分钟 · 🧩 十几道题 · 🎁 专属天赋说明书</p>
+        <p class="start-share-hint" id="start-share-hint">💬 做完记得分享给你的闺蜜，看看她是什么天赋人格～</p>
+        <div class="start-last" id="start-last"></div>
+      </div>
+    </section>
+
+    <!-- 答题页 -->
+    <section class="screen" id="screen-quiz" hidden>
+      <div class="quiz-top">
+        <div class="dim-chips" id="dim-chips"></div>
+        <div class="quiz-counter" id="quiz-counter"></div>
+      </div>
+      <div class="quiz-main" id="quiz-main"></div>
+      <!-- 主线完成 → 决胜环节 过渡插页 -->
+      <div class="quiz-interstitial" id="quiz-interstitial" hidden>
+        <div class="interstitial-box">
+          <div class="interstitial-emoji">🔮</div>
+          <div class="interstitial-title" id="interstitial-title">主线完成，还有 1 道灵魂拷问</div>
+          <div class="interstitial-sub">帮你确认最真实的自己…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 结果页 -->
+    <section class="screen" id="screen-result" hidden>
+      <div class="result-loading" id="result-loading">
+        <div class="loading-emoji">⛏️</div>
+        <div class="loading-text">正在挖掘你的天赋…</div>
+        <div class="loading-dots"><span></span><span></span><span></span></div>
+      </div>
+      <div class="result-content" id="result-content" hidden></div>
+    </section>
+
+  </div>
+
+  <script src="js/data-questions.js"></script>
+  <script src="js/data-types.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
